@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services · Cravin' Adventure Studios</title>
+<style>
+  :root{--electric:#6C5CE7;--violet:#4A3BAD;--charcoal:#12121f;--ink:#0b0b14;--paper:#f4f3fb;--muted:#9a98b5;--line:rgba(108,92,231,.22);--good:#39d98a}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--paper);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:920px;margin:0 auto;padding:0 28px}
+  a{color:inherit}
+
+  nav{position:sticky;top:0;z-index:50;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px 28px;background:rgba(11,11,20,.72);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .brand{font-weight:800;letter-spacing:1.6px;font-size:13px;text-transform:uppercase}
+  nav .brand span{color:var(--electric)}
+  nav .tag{font-size:11.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);text-align:right}
+
+  .hero{text-align:center;padding:90px 0 50px;background:radial-gradient(900px 440px at 50% -10%, rgba(108,92,231,.30), transparent 70%),linear-gradient(180deg,#15152a 0%,var(--ink) 100%)}
+  .eyebrow{font-size:12.5px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;color:var(--electric);margin-bottom:18px}
+  .hero h1{font-size:clamp(36px,6.5vw,64px);line-height:1.04;font-weight:800;letter-spacing:-1px}
+  .hero .sub{max-width:540px;margin:22px auto 0;color:var(--muted);font-size:clamp(16px,2.2vw,20px)}
+
+  main{padding:54px 0 30px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .svc{display:block;background:var(--charcoal);border:1px solid var(--line);border-radius:18px;padding:30px 28px;text-decoration:none;color:inherit;transition:border-color .15s,background .15s,transform .15s}
+  a.svc:hover{border-color:var(--electric);background:rgba(108,92,231,.08);transform:translateY(-2px)}
+  .svc .ic{width:34px;height:34px;stroke:var(--electric);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 8px rgba(108,92,231,.5))}
+  .svc h3{font-size:20px;font-weight:800;letter-spacing:-.3px;margin:18px 0 8px}
+  .svc p{font-size:14.5px;color:#cdccdf;line-height:1.6}
+  .svc .go{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--electric)}
+
+  .cta{text-align:center;padding:60px 0 20px}
+  .cta h2{font-size:clamp(26px,4vw,38px);font-weight:800;letter-spacing:-.5px}
+  .cta p{color:var(--muted);margin-top:12px;font-size:16px}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:30px;font-size:14px;font-weight:700;letter-spacing:.3px;text-decoration:none;transition:transform .15s,box-shadow .15s,background .15s}
+  .btn.primary{background:var(--electric);color:#fff}
+  .btn.primary:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(108,92,231,.4)}
+  .btn.ghost{border:1.5px solid var(--line);color:var(--paper)}
+  .btn.ghost:hover{border-color:var(--electric)}
+
+  footer{padding:50px 0 70px;text-align:center;border-top:1px solid var(--line);color:var(--muted);margin-top:30px}
+  footer .brand{font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--paper);font-size:14px}
+  footer a{color:var(--electric);text-decoration:none}
+
+  @media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div></div>
+  <div class="brand">CRAVIN' <span>ADVENTURE</span> STUDIOS</div>
+  <div class="tag">Services</div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Cravin' Adventure Studios</div>
+    <h1>What we make.</h1>
+    <p class="sub">Custom visuals, reels, and live projection for artists and events.</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="grid">
+
+      <a class="svc" href="https://cravinadventure.github.io/boutique-audio-visual-adventures/" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+        <h3>Recorded Audio-Visual DJ Sets</h3>
+        <p>Your set captured with custom visuals and lighting, then edited into one finished piece to share.</p>
+        <span class="go">See recorded sets &rarr;</span>
+      </a>
+
+      <a class="svc" href="https://cravinadventure.github.io/client-case-studies/" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg>
+        <h3>Reels &amp; Content Packs</h3>
+        <p>Your events and footage turned into post-ready social videos, cut on the beat and color graded.</p>
+        <span class="go">See client work &rarr;</span>
+      </a>
+
+      <div class="svc">
+        <svg class="ic" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        <h3>Live Visuals &amp; Projection</h3>
+        <p>Custom visuals, VJ-ing, and projection built around your music for live events and spaces.</p>
+      </div>
+
+      <div class="svc">
+        <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+        <h3>Branding &amp; Creative Direction</h3>
+        <p>Visual identity and creative direction for artists and brands who want a whole world, not just a logo.</p>
+      </div>
+
+    </div>
+
+    <section class="cta">
+      <h2>Let's make something.</h2>
+      <p>See the work, or start a project.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:cravinadventure@gmail.com">Start a project</a>
+        <a class="btn ghost" href="https://cravinadventure.github.io/client-case-studies/" target="_blank" rel="noopener">View case studies &rarr;</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="brand">CRAVIN' ADVENTURE STUDIOS</div>
+  <p style="margin-top:10px;font-size:14px">Custom visuals, reels, and live projection for artists and events.</p>
+  <p style="margin-top:8px;font-size:13px"><a href="mailto:cravinadventure@gmail.com">cravinadventure@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
